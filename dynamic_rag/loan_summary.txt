@@ -1,0 +1,17 @@
+--- Input Details ---
+
+User Profile:
+  Credit Score: 750
+  Age: 29
+  Past Trans: 17
+  Trend Score: 5.56
+  Cuss Score: 5.27
+  Risk Rating: 1
+
+Loan Info:
+  Tenure: 24
+  Principal: 100000
+
+--- Evaluation Result ---
+Loan Interest Rate: 7.72%
+

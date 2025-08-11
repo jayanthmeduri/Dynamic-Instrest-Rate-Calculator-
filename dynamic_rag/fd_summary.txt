@@ -1,0 +1,25 @@
+--- Input Details ---
+
+User Profile:
+  Credit Score: 750
+  Age: 29
+  Past Trans: 17
+  Trend Score: 5.56
+  Cuss Score: 5.27
+  Risk Rating: 1
+
+Loan Info:
+  Tenure: 24
+  Principal: 100000
+
+--- Evaluation Result ---
+Application Status: Approved
+FD Interest Rate: 8.35%
+
+--- Factor Contribution Breakdown ---
+Credit Score Contribution: 0.24 (28.5%)
+Risk Rating Contribution: 0.2 (23.8%)
+Age Factor Contribution: 0.07 (8.8%)
+Association Contribution: 0.07 (8.6%)
+Past Transaction Contribution: 0.2 (23.8%)
+Market Trend Contribution: 0.06 (6.7%)

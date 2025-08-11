@@ -1,0 +1,56 @@
+1) How is the interest rate calculated?
+The interest rate is calculated using a weighted score based on several factors like your credit score, risk rating, age, years with the bank, past transaction history, and the market trend. These factors contribute differently based on pre-defined weights. The formula for calculating the final interest rate is as follows:
+
+Final Interest Rate = Base Rate + (FD Discount in basis points / 100)
+
+Where the FD discount is based on a weighted sum of the factors.
+
+2) Can you explain how each factor affects the final interest rate?
+Each factor (such as credit score, risk rating, etc.) is given a weight that affects the final calculation of the FD discount. These weights vary depending on your individual data. Factors like your credit score may have a more significant influence compared to others like your association with the bank. This creates a comprehensive calculation that reflects your overall financial health.
+
+3) What is the range of scores for each factor?
+Credit Score: Ranges from 0 to 30 (scaled based on a score between 350 and 850).
+
+
+Risk Rating: Ranges from 0.2 to 1.0, where a lower rating is better.
+
+Age Factor: Ranges from 0.0 to 0.2, with higher ages contributing less to the final score.
+
+
+Association with Bank: Ranges from 0.0 to 0.4, depending on how long you've been with the bank.
+
+
+Past Transactions: Ranges from 0.2 to 1.0, depending on your transaction history
+
+Market Trend: Ranges from 0.0 to 1.0, reflecting how market conditions are affecting rates.
+
+
+4) How can I increase or decrease my interest rate?
+Your interest rate can increase or decrease by improving or worsening factors such as your credit score, risk rating, transaction history, and association with the bank. For example, improving your credit score or increasing the number of years with your bank could result in a lower interest rate. On the other hand, a higher risk rating or negative past transaction history can increase your interest rate.
+
+5) Will my interest rate change every year?
+Yes, your interest rate is recalculated every financial year based on your current financial data. Factors such as your credit score, past transaction history, and market trends will be considered again, which may cause your interest rate to adjust accordingly.
+
+6) What happens if I improve my credit score or reduce the risk rating?
+Improving your credit score or reducing your risk rating will result in a lower interest rate. These factors have a significant weight in determining the final score, so better performance in these areas can lead to a more favorable interest rate.
+
+7) How is the final interest rate determined?
+The final interest rate is determined by calculating the weighted contributions from each factor and adding them up to determine the FD discount. The base rate is then adjusted by this discount to arrive at the final rate.
+
+8) What formula is used to calculate the interest rate?
+The formula used to calculate the interest rate is:
+Final Rate = Base Rate + (FD Discount in basis points / 100)
+Where the FD discount is calculated based on a weighted score from multiple factors.
+
+9) Does this calculation consider multiple factors?
+Yes, the calculation considers multiple factors such as your credit score, risk rating, age, years with the bank, past transactions, and market trends. Each of these factors contributes differently to the final score.
+
+10) Will the interest rate change next year?
+Yes, your interest rate will change next year depending on your updated financial data. If your credit score improves or other factors change, it will reflect in the new calculation and impact the interest rate.
+
+11) Can I lock in my current interest rate?
+No, interest rates are dynamic and subject to change based on your performance and market conditions. It is always recalculated yearly, so locking in a rate is not possible.
+
+12) What happens if my credit score decreases or if I take a larger loan?
+If your credit score decreases or if you take out a larger loan, your interest rate may increase. A lower credit score and higher loan amounts generally increase the perceived risk, which results in a higher interest rate.
+

@@ -1,0 +1,23 @@
+
+Interest Rate Calculation – Parameter Weights and Explanations
+
+The interest rate in this system is calculated based on a weighted combination of several key parameters. Each parameter contributes a certain percentage to the final rate. The current weights for different bank are :
+{
+  "SBI": {
+    "Credit Score": 0.3,
+    "Market Condition": 0.1,
+    "Risk Rating": 0.2,
+    "Age Factor": 0.1,
+    "Bank Association": 0.1,
+    "Past Transaction": 0.2
+  },
+  "HDFC": {
+    "Credit Score": 0.2,
+    "Market Condition": 0.2,
+    "Risk Rating": 0.2,
+    "Age Factor": 0.1,
+    "Bank Association": 0.1,
+    "Past Transaction": 0.2
+  }
+}
+
